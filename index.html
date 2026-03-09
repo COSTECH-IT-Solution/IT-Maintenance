@@ -1,0 +1,186 @@
+<html>
+	<head>
+		
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+       <title>Laptop shop || Maintenace</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; background-color: #f4f4f4; }
+        .order-card { background: white; padding: 20px; border-radius: 8px; max-width: 400px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        input, select, button { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 4px; }
+        button { background-color: #25D366; color: white; border: none; font-weight: bold; cursor: pointer; }
+        button:hover { background-color: #1eb954; }
+        footer{background: green;}
+    </style>
+
+	<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Laptop Specialist</title>
+    <style>
+        /* CSS Variables for easy color changes */
+        :root {
+            --primary: #1eb954; /* WhatsApp Green */
+            --dark: #1a1a1a;
+            --light: #f4f4f4;
+            --text: #333;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+
+        body { background-color: var(--light); color: var(--text); line-height: 1.6; }
+
+        /* Navigation */
+        nav { background: var(--dark); color: white; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+        nav h1 { font-size: 1.5rem; color: var(--primary); }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-weight: 500; }
+        nav ul li a:hover{color: rgb(16, 241, 223)}
+        h3{ color:green; font-weight:600; }
+
+        /* Hero Section */
+        header { height: 60vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1000&q=80'); background-size: cover; color: white; padding: 0 20px; }
+        header h2 { font-size: 3rem; margin-bottom: 10px; }
+
+        /* Services Section */
+        .section { padding: 50px 10%; text-align: center; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px; }
+        .card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        .card i { font-size: 2rem; color: var(--primary); }
+
+        /* Contact Form */
+        .contact-container { max-width: 600px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        input, textarea { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 5px; outline: none; }
+        textarea { height: 100px; }
+        .btn { background: var(--primary); color: white; border: none; padding: 12px 25px; border-radius: 5px; cursor: pointer; font-size: 1rem; width: 100%; font-weight: bold; }
+        .btn:hover { background: #1eb954; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul { display: none; } /* Simplified for mobile */
+            header h2 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h1>COSTECH IT Solutions</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#About Us">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+    </nav>
+
+    <header id="home">
+        <h2>Premium Laptops & Repairs</h2>
+        <p>Expert sales and technical support delivered to your door.</p>
+        <h2>With COSTECH IT Solution We serve with pride & Care</h2>
+    </header>
+    
+
+    <section class="section" id="About Us">
+        <h3><u>About Us</u></h3>
+        <h4>Welcome to COSTECH IT Solution, Here we serve with Pride and Care</h4>
+        <p>COSTECH IT Solution was created in 2024 by Costanic Assatsa</p>
+
+    </section>
+
+    <section class="section" id="services">
+        <h3><u>My Services</u></h3>
+        <div class="grid">
+            <div class="card">
+                <h3>💻 Laptop Sales</h3>
+                <p>High-end MacBooks, Dell XPS, and Gaming rigs at the best prices.</p>
+            </div>
+            <div class="card">
+                <h3>🔧 Hardware Repair</h3>
+                <p>Screen replacements, battery upgrades, and motherboard fixes.</p>
+            </div>
+            <div class="card">
+                <h3>🚀 Software Optimization</h3>
+                <p>Windows/OS installations and speed boosting services.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h3>Hire Me / Request Service</h3>
+        <p style="margin-bottom: 20px;">Fill the form below to chat with me on WhatsApp</p>
+        
+        <div class="contact-container">
+            <input type="text" id="clientName" placeholder="Your Name" required>
+            <select id="serviceType">
+                <option value="Buying a Laptop">I want to buy a laptop</option>
+                <option value="Repair Service">I need a repair</option>
+                <option value="Consultation">General Inquiry</option>
+            </select>
+            <textarea id="clientMessage" placeholder="Tell me more about what you need..."></textarea>
+            <button class="btn" onclick="contactWhatsApp()">Send Request to WhatsApp</button>
+        </div>
+    </section>
+
+    <script>
+        function contactWhatsApp() {
+            // Replace with your actual phone number (country code first, no +)
+            const myNumber = "237 656746172"; 
+
+            const name = document.getElementById('clientName').value;
+            const service = document.getElementById('serviceType').value;
+            const message = document.getElementById('clientMessage').value;
+
+            if(name === "" || message === "") {
+                alert("Please fill in your name and message.");
+                return;
+            }
+
+            // Constructing the message
+            const finalMessage = `Hello! My name is *${name}*. %0A%0A` +
+                                 `I am interested in: *${service}* %0A` +
+                                 `*Details:* ${message}`;
+
+            const whatsappUrl = `https://wa.me/${myNumber}?text=${finalMessage}`;
+            
+            window.open(whatsappUrl, '_blank').focus();
+        }
+    </script>
+
+
+
+<script>
+    function sendToWhatsApp() {
+        // 1. Enter your phone number with country code (e.g., 237 for Cameroon)
+        const phoneNumber = "656746172"; 
+
+        // 2. Get values from the form
+        const laptop = document.getElementById('laptop').value;
+        const name = document.getElementById('name').value;
+        const address = document.getElementById('address').value;
+
+        // 3. Create the message template
+        const message = "Hello! I would like to place an order:%0A%0A" + 
+                        "*Laptop:* " + laptop + "%0A" + 
+                        "*Customer:* " + name + "%0A" + 
+                        "*Address:* " + address;
+
+        // 4. Open WhatsApp
+        const url = "https://wa.me/" + phoneNumber + "?text=" + message;
+        window.open(url, '_blank').focus();
+    }
+</script>
+
+</body>
+
+       
+
+	
+</body>
+</html>
